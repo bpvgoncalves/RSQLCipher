@@ -1,3 +1,8 @@
+# RSQLCipher 0.4.12
+
+## Other
+- Update bundled SQLCipher to version 4.22.0 (SQLite 3.55.0).
+
 # RSQLCipher 0.4.11
 
 ## Other
